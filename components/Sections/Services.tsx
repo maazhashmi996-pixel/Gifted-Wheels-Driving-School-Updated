@@ -190,7 +190,6 @@ const Services = () => {
                             onClick={(e) => e.stopPropagation()}
                             className="bg-white p-6 md:p-10 rounded-[2.5rem] shadow-2xl border border-slate-100 max-w-xl w-full relative my-8"
                         >
-                            {/* Close Button */}
                             <button
                                 onClick={() => setIsModalOpen(false)}
                                 className="absolute top-6 right-6 w-10 h-10 bg-slate-100 text-slate-600 hover:bg-yellow-500 hover:text-white rounded-full flex items-center justify-center transition-all z-10"
