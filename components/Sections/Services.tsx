@@ -203,7 +203,6 @@ const Services = () => {
                                         Book Your <span className="text-yellow-500">Lesson</span>
                                     </h3>
 
-                                    {/* Direct Dialing Link */}
                                     <a
                                         href="tel:9726328113"
                                         className="inline-flex items-center gap-1.5 text-sm font-black text-slate-700 hover:text-yellow-600 transition-colors bg-slate-100 hover:bg-yellow-50 px-3 py-1.5 rounded-xl border border-slate-200"
