@@ -174,7 +174,6 @@ const Services = () => {
                 </div>
             </div>
 
-            {/* Modal Popup for Card 2 & 3 */}
             <AnimatePresence>
                 {isModalOpen && (
                     <motion.div
